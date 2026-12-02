@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 240 200"
+   version="1.1"
+   id="svg27"
+   sodipodi:docname="image.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview27"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="3.5458333"
+     inkscape:cx="120"
+     inkscape:cy="99.976499"
+     inkscape:window-width="1708"
+     inkscape:window-height="1036"
+     inkscape:window-x="36"
+     inkscape:window-y="32"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg27" />
+  <defs
+     id="defs10">
+    <linearGradient
+       id="flameOuter"
+       x1="0%"
+       y1="100%"
+       x2="0%"
+       y2="0%">
+      <stop
+         offset="0%"
+         stop-color="#E63946"
+         id="stop1" />
+      <stop
+         offset="50%"
+         stop-color="#F77F00"
+         id="stop2" />
+      <stop
+         offset="100%"
+         stop-color="#FCBF49"
+         id="stop3" />
+    </linearGradient>
+    <linearGradient
+       id="flameInner"
+       x1="0%"
+       y1="100%"
+       x2="0%"
+       y2="0%">
+      <stop
+         offset="0%"
+         stop-color="#FCBF49"
+         id="stop4" />
+      <stop
+         offset="100%"
+         stop-color="#FFF3B0"
+         id="stop5" />
+    </linearGradient>
+    <linearGradient
+       id="torchGrad"
+       x1="0%"
+       y1="0%"
+       x2="100%"
+       y2="0%">
+      <stop
+         offset="0%"
+         stop-color="#B08968"
+         id="stop6" />
+      <stop
+         offset="40%"
+         stop-color="#EDE0D4"
+         id="stop7" />
+      <stop
+         offset="100%"
+         stop-color="#7F5539"
+         id="stop8" />
+    </linearGradient>
+    <linearGradient
+       id="laurelGrad"
+       x1="0%"
+       y1="100%"
+       x2="0%"
+       y2="0%">
+      <stop
+         offset="0%"
+         stop-color="#2D6A4F"
+         id="stop9" />
+      <stop
+         offset="100%"
+         stop-color="#52B788"
+         id="stop10" />
+    </linearGradient>
+  </defs>
+  <circle
+     cx="120"
+     cy="100"
+     r="92"
+     fill="#0F172A"
+     stroke="#1E293B"
+     stroke-width="4"
+     id="circle10"
+     style="fill:#f9f9f9;stroke:#269000;stroke-opacity:1" />
+  <g
+     fill="url(#laurelGrad)"
+     id="g19">
+    <path
+       d="M 112 172 C 65 162, 42 125, 48 75 C 52 115, 72 148, 112 162 Z"
+       id="path10" />
+    <ellipse
+       cx="52"
+       cy="82"
+       rx="5"
+       ry="12"
+       transform="rotate(-25 52 82)"
+       id="ellipse10" />
+    <ellipse
+       cx="47"
+       cy="102"
+       rx="5"
+       ry="13"
+       transform="rotate(-40 47 102)"
+       id="ellipse11" />
+    <ellipse
+       cx="51"
+       cy="123"
+       rx="5"
+       ry="13"
+       transform="rotate(-55 51 123)"
+       id="ellipse12" />
+    <ellipse
+       cx="63"
+       cy="142"
+       rx="5"
+       ry="13"
+       transform="rotate(-68 63 142)"
+       id="ellipse13" />
+    <ellipse
+       cx="82"
+       cy="157"
+       rx="5"
+       ry="12"
+       transform="rotate(-80 82 157)"
+       id="ellipse14" />
+    <path
+       d="M 128 172 C 175 162, 198 125, 192 75 C 188 115, 168 148, 128 162 Z"
+       id="path14" />
+    <ellipse
+       cx="188"
+       cy="82"
+       rx="5"
+       ry="12"
+       transform="rotate(25 188 82)"
+       id="ellipse15" />
+    <ellipse
+       cx="193"
+       cy="102"
+       rx="5"
+       ry="13"
+       transform="rotate(40 193 102)"
+       id="ellipse16" />
+    <ellipse
+       cx="189"
+       cy="123"
+       rx="5"
+       ry="13"
+       transform="rotate(55 189 123)"
+       id="ellipse17" />
+    <ellipse
+       cx="177"
+       cy="142"
+       rx="5"
+       ry="13"
+       transform="rotate(68 177 142)"
+       id="ellipse18" />
+    <ellipse
+       cx="158"
+       cy="157"
+       rx="5"
+       ry="12"
+       transform="rotate(80 158 157)"
+       id="ellipse19" />
+  </g>
+  <g
+     id="g21">
+    <path
+       d="M 120 18 C 138 38, 148 56, 134 74 C 128 81, 112 81, 106 74 C 92 56, 102 38, 120 18 Z"
+       fill="url(#flameOuter)"
+       id="path19" />
+    <path
+       d="M 132 36 C 146 48, 145 66, 130 74 C 135 62, 133 48, 132 36 Z"
+       fill="#F77F00"
+       id="path20" />
+    <path
+       d="M 120 36 C 129 48, 133 60, 125 72 C 122 76, 118 76, 115 72 C 107 60, 111 48, 120 36 Z"
+       fill="url(#flameInner)"
+       id="path21" />
+  </g>
+  <g
+     id="g23">
+    <path
+       d="M 100 74 L 140 74 L 134 86 L 106 86 Z"
+       fill="url(#torchGrad)"
+       id="path22" />
+    <rect
+       x="103"
+       y="86"
+       width="34"
+       height="5"
+       rx="2"
+       fill="#D4A373"
+       id="rect22" />
+    <polygon
+       points="108,91 132,91 124,148 116,148"
+       fill="url(#torchGrad)"
+       id="polygon22" />
+    <rect
+       x="114"
+       y="148"
+       width="12"
+       height="6"
+       rx="2"
+       fill="#7F5539"
+       id="rect23" />
+  </g>
+  <g
+     fill="none"
+     stroke-width="4.5"
+     transform="translate(0, 6)"
+     id="g27">
+    <circle
+       cx="84"
+       cy="112"
+       r="14"
+       stroke="#0081C8"
+       id="circle23" />
+    <circle
+       cx="120"
+       cy="112"
+       r="14"
+       stroke="#E2E8F0"
+       id="circle24" />
+    <circle
+       cx="156"
+       cy="112"
+       r="14"
+       stroke="#EE334E"
+       id="circle25" />
+    <circle
+       cx="102"
+       cy="126"
+       r="14"
+       stroke="#FCB131"
+       id="circle26" />
+    <circle
+       cx="138"
+       cy="126"
+       r="14"
+       stroke="#00A651"
+       id="circle27" />
+  </g>
+</svg>

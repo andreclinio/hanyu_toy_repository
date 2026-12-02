@@ -1,0 +1,59 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE066" />
+      <stop offset="50%" stop-color="#FFB703" />
+      <stop offset="100%" stop-color="#FB8500" />
+    </linearGradient>
+
+    
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3A86FF" />
+      <stop offset="100%" stop-color="#1D3557" />
+    </linearGradient>
+
+    
+    <linearGradient id="redGrad" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF006E" />
+      <stop offset="100%" stop-color="#D90429" />
+    </linearGradient>
+  </defs>
+
+  
+  <path d="M 100 12 L 176 42 L 176 105 C 176 150, 100 188, 100 188 C 100 188, 24 150, 24 105 L 24 42 Z" fill="#141824" stroke="#2B334D" stroke-width="4" />
+
+  
+  <polygon points="106,30 82,102 102,102 92,165 122,92 100,92" fill="#FFFFFF" opacity="0.12" />
+
+  
+  <path d="M 38 65 L 88 85 L 88 125 L 38 105 Z" fill="url(#blueGrad)" />
+  <circle cx="58" cy="92" r="7" fill="#FFFFFF" opacity="0.85" />
+
+  
+  <path d="M 162 65 L 112 85 L 112 125 L 162 105 Z" fill="url(#redGrad)" />
+  <circle cx="142" cy="92" r="7" fill="#FFFFFF" opacity="0.85" />
+
+  
+  <g transform="translate(0, 6)">
+    
+    <path d="M 76 58 C 60 58, 60 82, 78 82" fill="none" stroke="url(#goldGrad)" stroke-width="5" stroke-linecap="round" />
+    <path d="M 124 58 C 140 58, 140 82, 122 82" fill="none" stroke="url(#goldGrad)" stroke-width="5" stroke-linecap="round" />
+    
+    
+    <path d="M 74 48 L 126 48 L 120 88 C 117 102, 83 102, 80 88 Z" fill="url(#goldGrad)" />
+    
+    
+    <path d="M 82 54 L 90 54 L 87 84 C 85 84, 83 80, 82 76 Z" fill="#FFFFFF" opacity="0.4" />
+    
+    
+    <rect x="94" y="98" width="12" height="22" fill="#FB8500" />
+    
+    
+    <path d="M 78 120 L 122 120 L 128 134 L 72 134 Z" fill="url(#goldGrad)" />
+    <rect x="68" y="134" width="64" height="8" rx="3" fill="#2B334D" />
+  </g>
+
+  
+  <polygon points="100,22 103,31 112,31 105,36 107,45 100,40 93,45 95,36 88,31 97,31" fill="#FFE066" />
+</svg>
