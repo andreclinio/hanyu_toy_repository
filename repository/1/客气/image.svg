@@ -1,19 +1,284 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
-
 <svg
-   fill="#000000"
+   viewBox="0 0 240 240"
+   width="240"
+   height="240"
    version="1.1"
-   id="Layer_1"
-   width="800px"
-   height="800px"
-   viewBox="0 0 247 260"
-   xml:space="preserve"
+   id="svg18"
+   sodipodi:docname="image.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
    xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg"><defs
-   id="defs1" />
-<path
-   d="M242.4,148.5c-1.9,5.7-5.8,11.3-12.7,16.7c-9.9,7.7-27,6.6-33.3-6.8c-4.4-9.3-1.1-17,0.2-20.5c2.9-8.1,4-17.8,1-24.4  c-1.9-4.2,4.1-6.7,7.7-4.4c3.7,2.4,8.2,9.2,7,19.3s8,8.8,9.9,1.4c1.9-7.4-6.9-17.4-14.3-21.5L92,43l5.3-9.4l22.4,12.6l23-40.8  c1.8-3.2,5.9-4.4,9.2-2.6l59.5,33.5c3.2,1.8,4.4,5.9,2.6,9.2l-23,40.8L211,97.8c2.5-0.4,6.2-0.4,11,1.2c6.5,2.2,13.2,8.6,16.5,14.6  C241.3,118.7,248.3,130.2,242.4,148.5z M187.5,165.4c0,51.1-41.5,92.6-92.6,92.6c-51.1,0-92.6-41.5-92.6-92.6  c0-51.1,41.5-92.6,92.6-92.6C146,72.8,187.5,114.3,187.5,165.4z M96.7,188.9c0.3,0,0.6,0,1,0c8.9-0.3,16.7-4.3,21.4-11.1l-9.3-6.4  c-2.6,3.8-7.1,6-12.4,6.2c-5.7,0.2-11-2.1-14.2-6.2l-8.9,7C79.4,185,87.8,188.9,96.7,188.9z M151.6,218.2l-9.4-6.2  c-5,7.6-13.3,12.3-22.1,12.6c-8.8,0.4-17.1-3.6-22.9-10.9l-8.9,7c7.7,9.7,18.8,15.2,30.6,15.2c0.5,0,1,0,1.5,0  C132.9,235.3,144.5,228.7,151.6,218.2z M177.7,177.9l-8.2-5.6c-2.3,3.3-6.3,5.3-10.9,5.5c-5,0.2-9.7-1.9-12.5-5.5l-7.8,6.1  c4.6,5.8,11.9,9.3,19.8,9.3c0.3,0,0.6,0,0.8,0C166.8,187.4,173.6,183.9,177.7,177.9z"
-   id="path1"
-   style="fill:#ffcc00;stroke:#f11f0e;stroke-opacity:1" />
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview18"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="3.2666667"
+     inkscape:cx="120"
+     inkscape:cy="120"
+     inkscape:window-width="1920"
+     inkscape:window-height="970"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg18" />
+  <defs
+     id="defs10">
+    <linearGradient
+       id="bgCortez"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="1">
+      <stop
+         offset="0%"
+         stop-color="#38bdf8"
+         id="stop1" />
+      <stop
+         offset="50%"
+         stop-color="#818cf8"
+         id="stop2" />
+      <stop
+         offset="100%"
+         stop-color="#c084fc"
+         id="stop3" />
+    </linearGradient>
+    <radialGradient
+       id="faceCortez"
+       cx="101.9"
+       cy="112.85"
+       r="91.649997"
+       fx="101.9"
+       fy="112.85"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0%"
+         stop-color="#fef08a"
+         id="stop4" />
+      <stop
+         offset="65%"
+         stop-color="#facc15"
+         id="stop5" />
+      <stop
+         offset="100%"
+         stop-color="#eab308"
+         id="stop6" />
+    </radialGradient>
+    <linearGradient
+       id="hatGrad"
+       x1="-22.226111"
+       y1="-39.77304"
+       x2="-22.226111"
+       y2="4.6791812"
+       gradientTransform="scale(1.1697953,0.85485041)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0%"
+         stop-color="#334155"
+         id="stop7" />
+      <stop
+         offset="100%"
+         stop-color="#0f172a"
+         id="stop8" />
+    </linearGradient>
+    <linearGradient
+       id="bowGrad"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0">
+      <stop
+         offset="0%"
+         stop-color="#f43f5e"
+         id="stop9" />
+      <stop
+         offset="100%"
+         stop-color="#e11d48"
+         id="stop10" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#bowGrad"
+       id="linearGradient19"
+       x1="-23.75"
+       y1="-12.749892"
+       x2="1.7497838"
+       y2="-12.749892"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#bowGrad"
+       id="linearGradient20"
+       x1="-1.7497838"
+       y1="-12.749892"
+       x2="23.75"
+       y2="-12.749892"
+       gradientUnits="userSpaceOnUse" />
+  </defs>
+  <!-- Fundo quadrado colorido -->
+  <!-- Pequenos brilhos de simpatia e cordialidade -->
+  <!-- Rosto do emoji sorridente e gentil -->
+  <!-- Bochechas rosadas suaves -->
+  <!-- Olhos fechados em arco acolhedor e gentil -->
+  <!-- Sorriso cordial e educado -->
+  <!-- Gravata-borboleta vermelha na base (elegância / etiqueta) -->
+  <!-- Cartola sendo erguida em gesto clássico de cortesia e cumprimento -->
+  <!-- Mãozinha erguendo a aba do chapéu em cumprimento educado -->
+  <g
+     id="g19"
+     transform="matrix(1.1785714,0,0,1.1725571,-19.071425,-21.823037)">
+    <polygon
+       points="44,78 41,71 34,68 41,65 44,58 47,65 54,68 47,71 "
+       fill="#fef08a"
+       id="polygon10" />
+    <circle
+       cx="196"
+       cy="184"
+       r="6"
+       fill="#fbcfe8"
+       opacity="0.85"
+       id="circle10" />
+    <circle
+       cx="46"
+       cy="186"
+       r="5"
+       fill="#bae6fd"
+       opacity="0.85"
+       id="circle11" />
+    <circle
+       cx="116"
+       cy="134"
+       r="68"
+       fill="url(#faceCortez)"
+       stroke="#1e1b4b"
+       stroke-width="5"
+       id="circle12"
+       style="fill:url(#faceCortez)" />
+    <ellipse
+       cx="74"
+       cy="144"
+       rx="12"
+       ry="7"
+       fill="#fb7185"
+       opacity="0.55"
+       id="ellipse12" />
+    <ellipse
+       cx="158"
+       cy="144"
+       rx="12"
+       ry="7"
+       fill="#fb7185"
+       opacity="0.55"
+       id="ellipse13" />
+    <path
+       d="m 78,124 q 12,-14 24,0"
+       fill="none"
+       stroke="#1e1b4b"
+       stroke-width="5.5"
+       stroke-linecap="round"
+       id="path13" />
+    <path
+       d="m 130,124 q 12,-14 24,0"
+       fill="none"
+       stroke="#1e1b4b"
+       stroke-width="5.5"
+       stroke-linecap="round"
+       id="path14" />
+    <path
+       d="m 90,152 q 26,22 52,0"
+       fill="none"
+       stroke="#1e1b4b"
+       stroke-width="5.5"
+       stroke-linecap="round"
+       id="path15" />
+    <g
+       transform="translate(116,204)"
+       id="g16">
+      <polygon
+         points="-22,-11 -22,11 0,0 "
+         fill="url(#bowGrad)"
+         stroke="#1e1b4b"
+         stroke-width="3.5"
+         stroke-linejoin="round"
+         id="polygon15"
+         style="fill:url(#linearGradient19)" />
+      <polygon
+         points="22,-11 22,11 0,0 "
+         fill="url(#bowGrad)"
+         stroke="#1e1b4b"
+         stroke-width="3.5"
+         stroke-linejoin="round"
+         id="polygon16"
+         style="fill:url(#linearGradient20)" />
+      <rect
+         x="-5"
+         y="-5"
+         width="10"
+         height="10"
+         rx="3"
+         fill="#fda4af"
+         stroke="#1e1b4b"
+         stroke-width="3"
+         id="rect16" />
+    </g>
+    <g
+       transform="rotate(22,-87.625729,428.13066)"
+       id="g18">
+      <!-- Copa do chapéu -->
+      <rect
+         x="-24"
+         y="-32"
+         width="48"
+         height="34"
+         rx="6"
+         fill="url(#hatGrad)"
+         stroke="#1e1b4b"
+         stroke-width="4"
+         id="rect17"
+         style="fill:url(#hatGrad)" />
+      <!-- Fita dourada da cartola -->
+      <rect
+         x="-24"
+         y="-10"
+         width="48"
+         height="8"
+         fill="#fbbf24"
+         stroke="#1e1b4b"
+         stroke-width="2.5"
+         id="rect18" />
+      <!-- Aba da cartola -->
+      <ellipse
+         cx="0"
+         cy="2"
+         rx="38"
+         ry="8"
+         fill="#1e293b"
+         stroke="#1e1b4b"
+         stroke-width="4"
+         id="ellipse18" />
+    </g>
+    <circle
+       cx="182"
+       cy="84"
+       r="13"
+       fill="#fef08a"
+       stroke="#1e1b4b"
+       stroke-width="4"
+       id="circle18" />
+    <path
+       d="m 176,80 q 6,-4 12,0"
+       fill="none"
+       stroke="#1e1b4b"
+       stroke-width="3"
+       stroke-linecap="round"
+       id="path18" />
+  </g>
 </svg>

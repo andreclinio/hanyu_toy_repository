@@ -1,46 +1,228 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
-
 <svg
-   fill="#000000"
+   viewBox="0 0 240 240"
+   width="240"
+   height="240"
    version="1.1"
-   id="Layer_1"
-   width="800px"
-   height="800px"
-   viewBox="0 0 260 260"
-   xml:space="preserve"
+   id="svg16"
    sodipodi:docname="image.svg"
    inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg"><defs
-   id="defs1" /><sodipodi:namedview
-   id="namedview1"
-   pagecolor="#ffffff"
-   bordercolor="#000000"
-   borderopacity="0.25"
-   inkscape:showpageshadow="2"
-   inkscape:pageopacity="0.0"
-   inkscape:pagecheckerboard="0"
-   inkscape:deskcolor="#d1d1d1"
-   inkscape:zoom="1.03625"
-   inkscape:cx="399.51749"
-   inkscape:cy="400"
-   inkscape:window-width="1634"
-   inkscape:window-height="1036"
-   inkscape:window-x="36"
-   inkscape:window-y="32"
-   inkscape:window-maximized="0"
-   inkscape:current-layer="Layer_1" />
-<rect
-   style="fill:#ff0000;stroke:#000000;stroke-width:4.65504;stroke-dasharray:none;stroke-opacity:1"
-   id="rect1"
-   width="61.479378"
-   height="55.520393"
-   x="158.69336"
-   y="94.085403" /><path
-   d="M130,2C59.3,2,2,59.3,2,130s57.3,128,128,128s128-57.3,128-128S200.7,2,130,2z M58.2,120.2H35.8v-14h66.4v14  c0,0,0,20.4-22,20.4C68.6,140.6,59.1,131.6,58.2,120.2z M160.5,204.9c-20.1-9.2-43.1-9.1-63.1,0.3l-9.4-19.9  c25.9-12.2,55.6-12.3,81.6-0.4L160.5,204.9z M180.3,140.6c-12.2,0-22-9.8-22-22s9.8-22,22-22s22,9.8,22,22S192.5,140.6,180.3,140.6z   M207,81.5c-9.4-5.9-20.3-7.6-30.8-4.9c-10.8,2.9-19.9,10.2-25.6,20.7l-12.3-6.7c7.6-13.9,19.8-23.8,34.4-27.6  c14.2-3.7,29-1.4,41.7,6.5L207,81.5z"
-   id="path1"
-   style="fill:#ffcc00;stroke:#000000;stroke-opacity:1;stroke-width:5.290025;stroke-dasharray:none" />
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview16"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="3.2666667"
+     inkscape:cx="120"
+     inkscape:cy="120"
+     inkscape:window-width="1920"
+     inkscape:window-height="970"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg16" />
+  <defs
+     id="defs8">
+    <linearGradient
+       id="bgInveja"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="1">
+      <stop
+         offset="0%"
+         stop-color="#065f46"
+         id="stop1" />
+      <stop
+         offset="50%"
+         stop-color="#059669"
+         id="stop2" />
+      <stop
+         offset="100%"
+         stop-color="#65a30d"
+         id="stop3" />
+    </linearGradient>
+    <radialGradient
+       id="faceInveja"
+       cx="95.100001"
+       cy="103.65"
+       r="96.849996"
+       fx="95.100001"
+       fy="103.65"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0%"
+         stop-color="#bef264"
+         id="stop4" />
+      <stop
+         offset="60%"
+         stop-color="#4ade80"
+         id="stop5" />
+      <stop
+         offset="100%"
+         stop-color="#16a34a"
+         id="stop6" />
+    </radialGradient>
+    <linearGradient
+       id="targetHeart"
+       x1="-21.749795"
+       y1="-21.74974"
+       x2="21.749795"
+       y2="21.74985"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0%"
+         stop-color="#fbbf24"
+         id="stop7" />
+      <stop
+         offset="100%"
+         stop-color="#f43f5e"
+         id="stop8" />
+    </linearGradient>
+  </defs>
+  <!-- Fundo quadrado colorido -->
+  <!-- Nuvens / vapor sutil de ressentimento e desejo -->
+  <!-- Rosto do emoji verde ("verde de inveja") -->
+  <!-- Sobrancelhas franzidas assimétricas (desconfiança / ciúme) -->
+  <!-- Olho esquerdo (olhando de soslaio para o canto superior direito) -->
+  <!-- Olho direito (olhando de soslaio para o canto superior direito) -->
+  <!-- Boca apertada / torta de ciúme e inconformismo -->
+  <!-- Objeto brilhante de desejo/ciúme no canto superior direito que atrai o olhar -->
+  <g
+     id="g17"
+     transform="matrix(1.2253869,0,0,1.2395741,-30.722589,-21.621341)">
+    <circle
+       cx="42"
+       cy="56"
+       r="10"
+       fill="#a7f3d0"
+       opacity="0.35"
+       id="circle8" />
+    <circle
+       cx="54"
+       cy="46"
+       r="7"
+       fill="#d9f99d"
+       opacity="0.4"
+       id="circle9" />
+    <circle
+       cx="194"
+       cy="188"
+       r="12"
+       fill="#86efac"
+       opacity="0.3"
+       id="circle10" />
+    <circle
+       cx="110"
+       cy="126"
+       r="72"
+       fill="url(#faceInveja)"
+       stroke="#052e16"
+       stroke-width="5"
+       id="circle11"
+       style="fill:url(#faceInveja)" />
+    <path
+       d="m 64,96 34,8"
+       fill="none"
+       stroke="#052e16"
+       stroke-width="6"
+       stroke-linecap="round"
+       id="path11" />
+    <path
+       d="m 122,102 q 16,-10 34,-6"
+       fill="none"
+       stroke="#052e16"
+       stroke-width="6"
+       stroke-linecap="round"
+       id="path12" />
+    <ellipse
+       cx="82"
+       cy="116"
+       rx="13"
+       ry="11"
+       fill="#ffffff"
+       stroke="#052e16"
+       stroke-width="3.5"
+       id="ellipse12"
+       style="fill:#ffaaaa" />
+    <circle
+       cx="88"
+       cy="113"
+       r="6"
+       fill="#052e16"
+       id="circle12" />
+    <circle
+       cx="90"
+       cy="111"
+       r="2"
+       fill="#ffffff"
+       id="circle13" />
+    <ellipse
+       cx="138"
+       cy="116"
+       rx="13"
+       ry="11"
+       fill="#ffffff"
+       stroke="#052e16"
+       stroke-width="3.5"
+       id="ellipse13"
+       style="fill:#ffaaaa" />
+    <circle
+       cx="144"
+       cy="113"
+       r="6"
+       fill="#052e16"
+       id="circle14" />
+    <circle
+       cx="146"
+       cy="111"
+       r="2"
+       fill="#ffffff"
+       id="circle15" />
+    <path
+       d="m 86,154 q 20,-10 42,2"
+       fill="none"
+       stroke="#052e16"
+       stroke-width="6"
+       stroke-linecap="round"
+       id="path15" />
+    <line
+       x1="124"
+       y1="150"
+       x2="132"
+       y2="160"
+       stroke="#052e16"
+       stroke-width="4"
+       stroke-linecap="round"
+       id="line15" />
+    <g
+       transform="translate(186,56)"
+       id="g16">
+      <!-- Aura de destaque -->
+      <circle
+         cx="0"
+         cy="0"
+         r="28"
+         fill="#fef08a"
+         opacity="0.28"
+         id="circle16" />
+      <!-- Estrela/coração cobiçado -->
+      <polygon
+         points="12,20 0,13 -12,20 -10,6 -20,-4 -6,-6 0,-20 6,-6 20,-4 10,6 "
+         fill="url(#targetHeart)"
+         stroke="#052e16"
+         stroke-width="3.5"
+         stroke-linejoin="round"
+         id="polygon16"
+         style="fill:url(#targetHeart)" />
+    </g>
+  </g>
 </svg>

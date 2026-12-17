@@ -1,65 +1,189 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
-
 <svg
-   width="800px"
-   height="800px"
-   viewBox="0 0 24 24"
-   fill="none"
+   viewBox="0 0 240 240"
+   width="240"
+   height="240"
    version="1.1"
-   id="svg9"
+   id="svg12"
+   sodipodi:docname="image.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview12"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="3.2666667"
+     inkscape:cx="120"
+     inkscape:cy="120"
+     inkscape:window-width="1920"
+     inkscape:window-height="970"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg12" />
   <defs
-     id="defs9" />
-  <path
-     d="M7 5C7 6.10457 6.10457 7 5 7C3.89543 7 3 6.10457 3 5C3 3.89543 3.89543 3 5 3C6.10457 3 7 3.89543 7 5Z"
-     fill="#000000"
-     id="path1"
-     style="fill:#ff6600" />
-  <path
-     d="M14 5C14 6.10457 13.1046 7 12 7C10.8954 7 10 6.10457 10 5C10 3.89543 10.8954 3 12 3C13.1046 3 14 3.89543 14 5Z"
-     fill="#000000"
-     id="path2"
-     style="fill:#ff6600" />
-  <path
-     d="M19 7C20.1046 7 21 6.10457 21 5C21 3.89543 20.1046 3 19 3C17.8954 3 17 3.89543 17 5C17 6.10457 17.8954 7 19 7Z"
-     fill="#000000"
-     id="path3"
-     style="fill:#ff6600" />
-  <path
-     d="M7 12C7 13.1046 6.10457 14 5 14C3.89543 14 3 13.1046 3 12C3 10.8954 3.89543 10 5 10C6.10457 10 7 10.8954 7 12Z"
-     fill="#000000"
-     id="path4"
-     style="fill:#ff6600" />
-  <path
-     d="M12 14C13.1046 14 14 13.1046 14 12C14 10.8954 13.1046 10 12 10C10.8954 10 10 10.8954 10 12C10 13.1046 10.8954 14 12 14Z"
-     fill="#000000"
-     id="path5"
-     style="fill:#ff6600" />
-  <path
-     d="M21 12C21 13.1046 20.1046 14 19 14C17.8954 14 17 13.1046 17 12C17 10.8954 17.8954 10 19 10C20.1046 10 21 10.8954 21 12Z"
-     fill="#000000"
-     id="path6"
-     style="fill:#ff00ff" />
-  <path
-     d="M5 21C6.10457 21 7 20.1046 7 19C7 17.8954 6.10457 17 5 17C3.89543 17 3 17.8954 3 19C3 20.1046 3.89543 21 5 21Z"
-     fill="#000000"
-     id="path7"
-     style="fill:#ff6600" />
-  <path
-     d="M14 19C14 20.1046 13.1046 21 12 21C10.8954 21 10 20.1046 10 19C10 17.8954 10.8954 17 12 17C13.1046 17 14 17.8954 14 19Z"
-     fill="#000000"
-     id="path8"
-     style="fill:#ff6600" />
-  <path
-     d="M19 21C20.1046 21 21 20.1046 21 19C21 17.8954 20.1046 17 19 17C17.8954 17 17 17.8954 17 19C17 20.1046 17.8954 21 19 21Z"
-     fill="#000000"
-     id="path9"
-     style="fill:#ff6600" />
-  <path
-     d="M 12.982392,11.302514 12.291833,10.57101 13.875215,8.8937501 10.42242,5.2362288 l 0.976596,-1.034509 3.452788,3.6575293 1.583382,-1.6772663 0.690559,0.731505 v 4.3890262 z"
-     fill="#000000"
-     id="path1-2"
-     style="fill:#800080;stroke-width:0.710739" />
+     id="defs7">
+    <linearGradient
+       id="bgExemplo"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="1">
+      <stop
+         offset="0%"
+         stop-color="#0284c7"
+         id="stop1" />
+      <stop
+         offset="50%"
+         stop-color="#2563eb"
+         id="stop2" />
+      <stop
+         offset="100%"
+         stop-color="#4f46e5"
+         id="stop3" />
+    </linearGradient>
+    <linearGradient
+       id="cardGrad"
+       x1="30.042555"
+       y1="41.416252"
+       x2="30.042555"
+       y2="210.2268"
+       gradientTransform="scale(1.0485127,0.95373189)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0%"
+         stop-color="#ffffff"
+         id="stop4" />
+      <stop
+         offset="100%"
+         stop-color="#f1f5f9"
+         id="stop5" />
+    </linearGradient>
+    <linearGradient
+       id="highlightGrad"
+       x1="23.351153"
+       y1="174.14826"
+       x2="109.29445"
+       y2="174.14826"
+       gradientTransform="scale(1.8093325,0.55269)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0%"
+         stop-color="#fbbf24"
+         id="stop6" />
+      <stop
+         offset="100%"
+         stop-color="#f97316"
+         id="stop7" />
+    </linearGradient>
+  </defs>
+  <!-- Fundo quadrado colorido -->
+  <!-- Elementos decorativos de fundo -->
+  <!-- Cartão / lista de itens -->
+  <!-- Item 1 (contexto genérico) -->
+  <!-- Item 2 DESTACADO ("Por exemplo" / amostra selecionada) -->
+  <!-- Estrela / selo de amostra -->
+  <!-- Item 3 (contexto genérico) -->
+  <!-- Seta indicativa apontando para o exemplo -->
+  <g
+     id="g12"
+     transform="matrix(1.1227598,0,0,1.1403061,-10.800584,-17.280609)">
+    <circle
+       cx="42"
+       cy="48"
+       r="10"
+       fill="#38bdf8"
+       opacity="0.45"
+       id="circle7" />
+    <circle
+       cx="198"
+       cy="192"
+       r="14"
+       fill="#818cf8"
+       opacity="0.45"
+       id="circle8" />
+    <rect
+       x="34"
+       y="42"
+       width="172"
+       height="156"
+       rx="20"
+       fill="url(#cardGrad)"
+       stroke="#1e293b"
+       stroke-width="5"
+       id="rect8"
+       style="fill:url(#cardGrad)" />
+    <circle
+       cx="62"
+       cy="76"
+       r="9"
+       fill="#94a3b8"
+       id="circle9" />
+    <rect
+       x="82"
+       y="70"
+       width="96"
+       height="12"
+       rx="6"
+       fill="#cbd5e1"
+       id="rect9" />
+    <rect
+       x="44"
+       y="98"
+       width="152"
+       height="44"
+       rx="12"
+       fill="url(#highlightGrad)"
+       stroke="#1e293b"
+       stroke-width="3.5"
+       id="rect10"
+       style="fill:url(#highlightGrad)" />
+    <polygon
+       points="64,126 57,130 59,122 53,117 61,116 64,108 67,116 75,117 69,122 71,130 "
+       fill="#ffffff"
+       id="polygon10" />
+    <rect
+       x="84"
+       y="114"
+       width="96"
+       height="12"
+       rx="6"
+       fill="#ffffff"
+       id="rect11" />
+    <circle
+       cx="62"
+       cy="164"
+       r="9"
+       fill="#94a3b8"
+       id="circle11" />
+    <rect
+       x="82"
+       y="158"
+       width="76"
+       height="12"
+       rx="6"
+       fill="#cbd5e1"
+       id="rect12" />
+    <path
+       d="M 18,120 H 38"
+       stroke="#fde047"
+       stroke-width="6"
+       stroke-linecap="round"
+       id="path12" />
+    <polygon
+       points="32,128 44,120 32,112 "
+       fill="#fde047"
+       stroke="#1e293b"
+       stroke-width="2"
+       stroke-linejoin="round"
+       id="polygon12" />
+  </g>
 </svg>

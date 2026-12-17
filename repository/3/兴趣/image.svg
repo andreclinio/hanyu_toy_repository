@@ -1,40 +1,213 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
-
 <svg
-   fill="#000000"
-   height="800px"
-   width="800px"
+   viewBox="0 0 240 240"
+   width="240"
+   height="240"
    version="1.1"
-   id="Layer_1"
-   viewBox="0 0 256 256"
-   xml:space="preserve"
-   sodipodi:docname="curiosity-person-people-emotion-svgrepo-com.svg"
+   id="svg16"
+   sodipodi:docname="image.svg"
    inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg"><defs
-   id="defs1" /><sodipodi:namedview
-   id="namedview1"
-   pagecolor="#ffffff"
-   bordercolor="#000000"
-   borderopacity="0.25"
-   inkscape:showpageshadow="2"
-   inkscape:pageopacity="0.0"
-   inkscape:pagecheckerboard="0"
-   inkscape:deskcolor="#d1d1d1"
-   inkscape:zoom="1.03625"
-   inkscape:cx="400"
-   inkscape:cy="400"
-   inkscape:window-width="1771"
-   inkscape:window-height="1036"
-   inkscape:window-x="36"
-   inkscape:window-y="32"
-   inkscape:window-maximized="0"
-   inkscape:current-layer="Layer_1" />
-<path
-   id="XMLID_31_"
-   d="M199.8,70.7c-6.4,0-11.5-5.1-11.5-11.5s5.2-11.5,11.6-11.5c6.3,0.1,11.5,5.2,11.5,11.6  S206.2,70.8,199.8,70.7z M136.5,255h-94v-67.2c-21-16.1-33.6-41.2-33.6-69.3c0-4.3,0.4-8.5,1-12.6l0,0C1.5,63.7,25,20.6,66.7,5.7  c37.7-13.5,82.5,2.4,100.8,30.9c1.6,2.5,3.9,6.7,6,10.8l-11.9,4.4c0.2,0.1,0.4,0.2,0.6,0.3c3,1.8,4,5.7,2.2,8.7l-5.4,9l15.6-4.8  c0.4-0.1,0.9-0.2,1.3-0.2c4.2-0.8,9.1-0.5,13.7,3.7c0.3,0.3,1,0.8,1.4,1.3L210.5,94H228c3.5,0,6.3,2.5,6.3,6s-2.8,6-6.3,6l0,0  l-20.6,0.2c-1.9,0-3.7-0.7-4.9-2.2l-12-14.7l-6,9.7l-33.7-0.3c2.8-6,8.8-12.2,11.1-16.6l-14.7,4.4c-0.7,0.2-1.3,0.3-1.9,0.3  c-1.9,0-3.8-0.8-5-2.4c-1.7-2.1-1.8-5-0.5-7.2l13.3-22.9l-142,50.6H150h0.1h33.8l1.6,15l18.3,46.4c0.4,0.9,0.6,2.1,0.6,3.2  c0,4-3.2,7.5-7.1,7.5h-11.8v24c0,19.2-15.6,34-34.8,34h-14.2V255z M163.8,137.6c5.4,0,9.8-4.4,9.8-9.9c0-5.4-4.4-9.8-9.8-9.8  c-5.5,0-9.9,4.4-9.9,9.8C153.9,133.2,158.3,137.6,163.8,137.6z"
-   style="fill:#d4aa00;stroke:#000000;stroke-opacity:1" />
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview16"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="3.2666667"
+     inkscape:cx="120"
+     inkscape:cy="120"
+     inkscape:window-width="1920"
+     inkscape:window-height="970"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg16" />
+  <defs
+     id="defs9">
+    <linearGradient
+       id="bgCuriosidade"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="1">
+      <stop
+         offset="0%"
+         stop-color="#f59e0b"
+         id="stop1" />
+      <stop
+         offset="50%"
+         stop-color="#ec4899"
+         id="stop2" />
+      <stop
+         offset="100%"
+         stop-color="#6366f1"
+         id="stop3" />
+    </linearGradient>
+    <linearGradient
+       id="boxBody"
+       x1="51.171093"
+       y1="148.42853"
+       x2="51.171093"
+       y2="245.77841"
+       gradientTransform="scale(1.2018504,0.83205029)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0%"
+         stop-color="#38bdf8"
+         id="stop4" />
+      <stop
+         offset="100%"
+         stop-color="#0284c7"
+         id="stop5" />
+    </linearGradient>
+    <linearGradient
+       id="boxLid"
+       x1="24.432513"
+       y1="235.10681"
+       x2="81.221596"
+       y2="235.10681"
+       gradientTransform="scale(2.2715633,0.44022545)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0%"
+         stop-color="#fde047"
+         id="stop6" />
+      <stop
+         offset="100%"
+         stop-color="#f97316"
+         id="stop7" />
+    </linearGradient>
+    <linearGradient
+       id="qGrad"
+       x1="108.21863"
+       y1="45.971753"
+       x2="108.21863"
+       y2="90.564353"
+       gradientTransform="scale(0.91943506,1.0876244)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0%"
+         stop-color="#ffffff"
+         id="stop8" />
+      <stop
+         offset="100%"
+         stop-color="#fef08a"
+         id="stop9" />
+    </linearGradient>
+  </defs>
+  <!-- Fundo quadrado colorido -->
+  <!-- Feixe de luz / descoberta saindo de dentro da caixa entreaberta -->
+  <!-- Caixa misteriosa (base) -->
+  <!-- Detalhe de fechadura / fita na caixa -->
+  <!-- Tampa da caixa entreaberta em ângulo (espiando o conteúdo) -->
+  <!-- Ponto de interrogação vibrante emergindo da caixa -->
+  <!-- Partículas e estrelas de descoberta ao redor -->
+  <g
+     id="g16"
+     transform="matrix(1.3041085,0,0,1.3692308,-36.49302,-48.757696)">
+    <polygon
+       points="74,126 166,126 196,42 44,42 "
+       fill="#fef08a"
+       opacity="0.32"
+       id="polygon9" />
+    <rect
+       x="64"
+       y="126"
+       width="112"
+       height="76"
+       rx="14"
+       fill="url(#boxBody)"
+       stroke="#1e1b4b"
+       stroke-width="5"
+       stroke-linejoin="round"
+       id="rect10"
+       style="fill:url(#boxBody)" />
+    <rect
+       x="110"
+       y="126"
+       width="20"
+       height="76"
+       fill="#0369a1"
+       stroke="#1e1b4b"
+       stroke-width="4"
+       id="rect11" />
+    <circle
+       cx="120"
+       cy="158"
+       r="8"
+       fill="#fde047"
+       stroke="#1e1b4b"
+       stroke-width="3.5"
+       id="circle11" />
+    <g
+       transform="rotate(-18,64,126)"
+       id="g12">
+      <rect
+         x="58"
+         y="106"
+         width="124"
+         height="20"
+         rx="8"
+         fill="url(#boxLid)"
+         stroke="#1e1b4b"
+         stroke-width="5"
+         stroke-linejoin="round"
+         id="rect12"
+         style="fill:url(#boxLid)" />
+    </g>
+    <path
+       d="m 104,68 c 0,-18 32,-18 32,0 0,12 -16,14 -16,26"
+       fill="none"
+       stroke="#1e1b4b"
+       stroke-width="16"
+       stroke-linecap="round"
+       id="path12" />
+    <path
+       d="m 104,68 c 0,-18 32,-18 32,0 0,12 -16,14 -16,26"
+       fill="none"
+       stroke="url(#qGrad)"
+       stroke-width="9"
+       stroke-linecap="round"
+       id="path13"
+       style="stroke:url(#qGrad)" />
+    <circle
+       cx="120"
+       cy="112"
+       r="8"
+       fill="#1e1b4b"
+       id="circle13" />
+    <circle
+       cx="120"
+       cy="112"
+       r="4.5"
+       fill="#fef08a"
+       id="circle14" />
+    <polygon
+       points="56,94 53,87 46,84 53,81 56,74 59,81 66,84 59,87 "
+       fill="#ffffff"
+       id="polygon14" />
+    <polygon
+       points="184,88 181,81 174,78 181,75 184,68 187,75 194,78 187,81 "
+       fill="#fde047"
+       id="polygon15" />
+    <circle
+       cx="176"
+       cy="108"
+       r="4.5"
+       fill="#34d399"
+       id="circle15" />
+    <circle
+       cx="64"
+       cy="104"
+       r="4"
+       fill="#bae6fd"
+       id="circle16" />
+  </g>
 </svg>
