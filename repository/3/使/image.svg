@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 240 240"
+   width="240"
+   height="240"
+   version="1.1"
+   id="svg15"
+   sodipodi:docname="image.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview15"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="3.2666667"
+     inkscape:cx="120"
+     inkscape:cy="120"
+     inkscape:window-width="1920"
+     inkscape:window-height="970"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg15" />
+  <defs
+     id="defs10">
+    <linearGradient
+       id="bgCausa"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="1">
+      <stop
+         offset="0%"
+         stop-color="#0f172a"
+         id="stop1" />
+      <stop
+         offset="50%"
+         stop-color="#312e81"
+         id="stop2" />
+      <stop
+         offset="100%"
+         stop-color="#6d28d9"
+         id="stop3" />
+    </linearGradient>
+    <linearGradient
+       id="causeGrad"
+       x1="26"
+       y1="58"
+       x2="102"
+       y2="134"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0%"
+         stop-color="#fbbf24"
+         id="stop4" />
+      <stop
+         offset="100%"
+         stop-color="#f97316"
+         id="stop5" />
+    </linearGradient>
+    <linearGradient
+       id="effectGrad"
+       x1="136"
+       y1="128"
+       x2="216"
+       y2="208"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0%"
+         stop-color="#34d399"
+         id="stop6" />
+      <stop
+         offset="100%"
+         stop-color="#06b6d4"
+         id="stop7" />
+    </linearGradient>
+    <linearGradient
+       id="arrowGrad"
+       x1="86.54987"
+       y1="108.42304"
+       x2="128.97628"
+       y2="108.42304"
+       gradientTransform="scale(1.1785113,0.84852814)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0%"
+         stop-color="#f97316"
+         id="stop8" />
+      <stop
+         offset="50%"
+         stop-color="#f43f5e"
+         id="stop9" />
+      <stop
+         offset="100%"
+         stop-color="#38bdf8"
+         id="stop10" />
+    </linearGradient>
+  </defs>
+  <!-- Fundo quadrado colorido -->
+  <!-- Ondas de energia emanando de A (causa) -->
+  <!-- Bloco A (Causa / Origem) à esquerda -->
+  <!-- Letra A geométrica -->
+  <!-- Seta curva de impacto / causalidade de A para B -->
+  <!-- Bloco B (Efeito / Consequência) à direita inferior -->
+  <!-- Letra B geométrica -->
+  <!-- Partículas de reação no impacto -->
+  <g
+     id="g15"
+     transform="matrix(1.1770294,0,0,1.1967458,-19.037532,-34.828882)">
+    <circle
+       cx="64"
+       cy="96"
+       r="44"
+       fill="none"
+       stroke="#fbbf24"
+       stroke-width="2.5"
+       stroke-dasharray="6, 6"
+       opacity="0.5"
+       id="circle10" />
+    <rect
+       x="28"
+       y="60"
+       width="72"
+       height="72"
+       rx="18"
+       fill="url(#causeGrad)"
+       stroke="#ffffff"
+       stroke-width="4"
+       id="rect11"
+       style="fill:url(#causeGrad)" />
+    <path
+       d="M 64,78 50,114 M 64,78 78,114 M 54,103 h 20"
+       fill="none"
+       stroke="#1e1b4b"
+       stroke-width="6"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       id="path11" />
+    <path
+       d="m 106,96 c 28,0 38,12 42,28"
+       fill="none"
+       stroke="url(#arrowGrad)"
+       stroke-width="8"
+       stroke-linecap="round"
+       id="path12"
+       style="stroke:url(#arrowGrad)" />
+    <polygon
+       points="135,118 161,118 148,136 "
+       fill="#38bdf8"
+       stroke="#ffffff"
+       stroke-width="2"
+       stroke-linejoin="round"
+       id="polygon12" />
+    <circle
+       cx="176"
+       cy="168"
+       r="38"
+       fill="url(#effectGrad)"
+       stroke="#ffffff"
+       stroke-width="4"
+       id="circle12"
+       style="fill:url(#effectGrad)" />
+    <path
+       d="m 166,150 v 36 m 0,-36 h 14 a 9,9 0 0 1 0,18 h -14 m 0,0 h 16 a 9,9 0 0 1 0,18 h -16"
+       fill="none"
+       stroke="#064e3b"
+       stroke-width="5.5"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       id="path13" />
+    <circle
+       cx="132"
+       cy="168"
+       r="4"
+       fill="#fde047"
+       id="circle13"
+       style="fill:#ffd42a" />
+    <circle
+       cx="214"
+       cy="134"
+       r="3.5"
+       fill="#38bdf8"
+       id="circle14" />
+    <circle
+       cx="198"
+       cy="118"
+       r="3"
+       fill="#f43f5e"
+       id="circle15"
+       style="fill:#ff0000" />
+  </g>
+</svg>
