@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="50%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+    <linearGradient id="bubbleGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f8fafc" />
+    </linearGradient>
+  </defs>
+
+  <!-- Fundo quadrado colorido -->
+  <rect width="240" height="240" rx="28" fill="url(#bgGrad)" />
+
+  <!-- Elementos decorativos de fundo -->
+  <circle cx="46" cy="48" r="10" fill="#fde047" opacity="0.85" />
+  <circle cx="196" cy="188" r="14" fill="#38bdf8" opacity="0.85" />
+
+  <!-- Balão de fala / expressão central -->
+  <path d="M 48 64 H 192 A 20 20 0 0 1 212 84 V 144 A 20 20 0 0 1 192 164 H 104 L 74 190 V 164 H 48 A 20 20 0 0 1 28 144 V 84 A 20 20 0 0 1 48 64 Z" fill="url(#bubbleGrad)" stroke="#1e1b4b" stroke-width="5" stroke-linejoin="round" />
+
+  <!-- Aspas de destaque (esquerda superior) -->
+  <g fill="#f59e0b">
+    <path d="M 52 94 C 52 84 58 78 66 78 V 84 C 61 84 59 87 59 91 H 65 V 102 H 52 Z" />
+    <path d="M 70 94 C 70 84 76 78 84 78 V 84 C 79 84 77 87 77 91 H 83 V 102 H 70 Z" />
+  </g>
+
+  <!-- Barras coloridas representando uma palavra / termo -->
+  <rect x="94" y="88" width="84" height="14" rx="7" fill="#3b82f6" />
+  <rect x="54" y="114" width="52" height="14" rx="7" fill="#10b981" />
+  <rect x="114" y="114" width="68" height="14" rx="7" fill="#ec4899" />
+
+  <!-- Aspas de fechamento (direita inferior) -->
+  <g fill="#f59e0b">
+    <path d="M 164 142 C 164 152 158 158 150 158 V 152 C 155 152 157 149 157 145 H 151 V 134 H 164 Z" />
+    <path d="M 182 142 C 182 152 176 158 168 158 V 152 C 173 152 175 149 175 145 H 169 V 134 H 182 Z" />
+  </g>
+
+  <!-- Cursor de texto / destaque de termo -->
+  <rect x="188" y="111" width="4" height="20" rx="2" fill="#f97316" />
+</svg>

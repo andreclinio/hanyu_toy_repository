@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="bgDificil" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f97316" />
+      <stop offset="50%" stop-color="#e11d48" />
+      <stop offset="100%" stop-color="#7c3aed" />
+    </linearGradient>
+    <linearGradient id="mountainGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#475569" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="boulderGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+  </defs>
+
+  <!-- Fundo quadrado colorido -->
+  <rect width="240" height="240" rx="28" fill="url(#bgDificil)" />
+
+  <!-- Nuvem de tensão / tempestade no topo -->
+  <path d="M 48 64 A 14 14 0 0 1 60 44 A 18 18 0 0 1 94 42 A 14 14 0 0 1 108 62 Z" fill="#f8fafc" opacity="0.85" />
+  
+  <!-- Pequeno raio de desafio -->
+  <polygon points="78,60 68,78 78,78 72,94 90,72 80,72" fill="#fde047" />
+
+  <!-- Montanha íngreme (subida difícil) -->
+  <polygon points="18,212 184,48 222,212" fill="url(#mountainGrad)" stroke="#0f172a" stroke-width="5" stroke-linejoin="round" />
+
+  <!-- Pico nevado no topo da montanha -->
+  <polygon points="184,48 160,72 172,76 184,68 194,78 202,72" fill="#f8fafc" stroke="#0f172a" stroke-width="3" stroke-linejoin="round" />
+
+  <!-- Bandeira de meta distante no cume -->
+  <line x1="184" y1="24" x2="184" y2="48" stroke="#f8fafc" stroke-width="4" stroke-linecap="round" />
+  <polygon points="184,24 206,31 184,38" fill="#38bdf8" stroke="#0f172a" stroke-width="2.5" stroke-linejoin="round" />
+
+  <!-- Rocha pesada sendo empurrada ladeira acima -->
+  <circle cx="116" cy="96" r="24" fill="url(#boulderGrad)" stroke="#0f172a" stroke-width="5" />
+  <path d="M 106 88 Q 116 82 124 90" fill="none" stroke="#fef3c7" stroke-width="3" stroke-linecap="round" />
+
+  <!-- Figura estilizada empurrando a rocha na subida -->
+  <!-- Cabeça -->
+  <circle cx="84" cy="122" r="9" fill="#38bdf8" stroke="#0f172a" stroke-width="4" />
+  <!-- Tronco inclinado -->
+  <line x1="80" y1="131" x2="64" y2="154" stroke="#38bdf8" stroke-width="8" stroke-linecap="round" />
+  <!-- Braços empurrando a pedra -->
+  <line x1="78" y1="135" x2="96" y2="112" stroke="#38bdf8" stroke-width="6" stroke-linecap="round" />
+  <!-- Pernas fazendo força na encosta -->
+  <polyline points="64,154 74,168 68,182" fill="none" stroke="#38bdf8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <polyline points="64,154 48,166 44,184" fill="none" stroke="#38bdf8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Gotas de suor / esforço -->
+  <circle cx="66" cy="112" r="3" fill="#bae6fd" />
+  <circle cx="60" cy="122" r="2.5" fill="#bae6fd" />
+</svg>
