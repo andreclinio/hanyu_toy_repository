@@ -6,10 +6,6 @@
    id="Layer_1"
    viewBox="0 0 512 512"
    xml:space="preserve"
-   sodipodi:docname="image.svg"
-   inkscape:version="1.3.1 (9b9bdc1480, 2023-11-25, custom)"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg"><defs
    id="defs30">
@@ -26,24 +22,7 @@
 	
 	
 	
-</defs><sodipodi:namedview
-   id="namedview30"
-   pagecolor="#ffffff"
-   bordercolor="#000000"
-   borderopacity="0.25"
-   inkscape:showpageshadow="2"
-   inkscape:pageopacity="0.0"
-   inkscape:pagecheckerboard="0"
-   inkscape:deskcolor="#d1d1d1"
-   inkscape:zoom="2.1132812"
-   inkscape:cx="256"
-   inkscape:cy="256"
-   inkscape:window-width="2560"
-   inkscape:window-height="1324"
-   inkscape:window-x="0"
-   inkscape:window-y="0"
-   inkscape:window-maximized="1"
-   inkscape:current-layer="Layer_1" />
+</defs>
 <rect
    x="11.584"
    y="171.646"
@@ -94,7 +73,6 @@
    y="-224.45"
    id="text30"
    transform="scale(-1.1676703,-0.85640613)"><tspan
-     sodipodi:role="line"
      id="tspan30"
      x="-412.72699"
      y="-224.45"

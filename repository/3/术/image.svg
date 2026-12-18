@@ -7,32 +7,10 @@
    viewBox="0 0 64 64"
    version="1.1"
    id="svg6"
-   sodipodi:docname="skill.svg"
-   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
   <defs
      id="defs6" />
-  <sodipodi:namedview
-     id="namedview6"
-     pagecolor="#ffffff"
-     bordercolor="#000000"
-     borderopacity="0.25"
-     inkscape:showpageshadow="2"
-     inkscape:pageopacity="0.0"
-     inkscape:pagecheckerboard="0"
-     inkscape:deskcolor="#d1d1d1"
-     inkscape:zoom="1.03625"
-     inkscape:cx="399.51749"
-     inkscape:cy="400"
-     inkscape:window-width="1640"
-     inkscape:window-height="1036"
-     inkscape:window-x="36"
-     inkscape:window-y="32"
-     inkscape:window-maximized="0"
-     inkscape:current-layer="svg6" />
   <path
      fill="#595959"
      d="m 8,43.913885 c 0,-2.209726 1.7750001,-4.214451 3.969272,-4.478244 L 31.875,37.042594 51.780729,39.435641 C 53.972897,39.699181 55.75,41.699205 55.75,43.913885 V 60.042594 H 8 Z"

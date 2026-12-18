@@ -3,32 +3,10 @@
    viewBox="0 0 640 640"
    version="1.1"
    id="svg1"
-   sodipodi:docname="image.svg"
-   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
   <defs
      id="defs1" />
-  <sodipodi:namedview
-     id="namedview1"
-     pagecolor="#ffffff"
-     bordercolor="#000000"
-     borderopacity="0.25"
-     inkscape:showpageshadow="2"
-     inkscape:pageopacity="0.0"
-     inkscape:pagecheckerboard="0"
-     inkscape:deskcolor="#d1d1d1"
-     inkscape:zoom="1.1921875"
-     inkscape:cx="319.5806"
-     inkscape:cy="320"
-     inkscape:window-width="1033"
-     inkscape:window-height="991"
-     inkscape:window-x="26"
-     inkscape:window-y="23"
-     inkscape:window-maximized="0"
-     inkscape:current-layer="svg1" />
   <!--!Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
   <path
      d="m 291.7903,108.67235 -197.999999,198 c -10.9,10.9 -17,25.6 -17,41 0,15.4 6.1,30.1 17,41 l 197.999999,198 c 10.9,10.9 25.6,17 41,17 15.4,0 30.1,-6.1 41,-17 l 198,-198 c 10.9,-10.9 17,-25.6 17,-41 0,-15.4 -6.1,-30.1 -17,-41 l -198,-198 c -10.9,-10.900004 -25.6,-17.000004 -41,-17.000004 -15.4,0 -30.1,6.1 -41,17.000004 z m 170,240 -72,72 c -9.4,9.4 -24.6,9.4 -33.9,0 -9.3,-9.4 -9.4,-24.6 0,-33.9 l 31,-31 h -78.1 c -13.3,0 -24,10.7 -24,24 v 40 c 0,13.3 -10.7,24 -24,24 -13.3,0 -24,-10.7 -24,-24 v -40 c 0,-39.8 32.2,-72 72,-72 h 78.1 l -31,-31 c -9.4,-9.4 -9.4,-24.6 0,-33.9 9.4,-9.3 24.6,-9.4 33.9,0 l 72,72 c 9.4,9.4 9.4,24.6 0,33.9 z"

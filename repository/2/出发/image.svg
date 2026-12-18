@@ -8,10 +8,6 @@
    class="icon"
    version="1.1"
    id="svg36"
-   sodipodi:docname="chufa.svg"
-   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:xlink="http://www.w3.org/1999/xlink"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
@@ -33,7 +29,6 @@
          id="stop2" />
     </linearGradient>
     <linearGradient
-       inkscape:collect="always"
        xlink:href="#linearGradient-1"
        id="linearGradient7"
        x1="145.9987"
@@ -43,7 +38,6 @@
        gradientTransform="scale(1.2328868,0.81110445)"
        gradientUnits="userSpaceOnUse" />
     <linearGradient
-       inkscape:collect="always"
        xlink:href="#linearGradient-1"
        id="linearGradient9"
        x1="186.55392"
@@ -53,7 +47,6 @@
        gradientTransform="scale(1.2328868,0.81110445)"
        gradientUnits="userSpaceOnUse" />
     <linearGradient
-       inkscape:collect="always"
        xlink:href="#linearGradient-1"
        id="linearGradient36"
        gradientUnits="userSpaceOnUse"
@@ -63,24 +56,6 @@
        x2="145.9987"
        y2="78.904757" />
   </defs>
-  <sodipodi:namedview
-     id="namedview36"
-     pagecolor="#ffffff"
-     bordercolor="#000000"
-     borderopacity="0.25"
-     inkscape:showpageshadow="2"
-     inkscape:pageopacity="0.0"
-     inkscape:pagecheckerboard="0"
-     inkscape:deskcolor="#d1d1d1"
-     inkscape:zoom="0.98"
-     inkscape:cx="400"
-     inkscape:cy="400"
-     inkscape:window-width="1920"
-     inkscape:window-height="970"
-     inkscape:window-x="0"
-     inkscape:window-y="0"
-     inkscape:window-maximized="1"
-     inkscape:current-layer="svg36" />
   <g
      id="g36"
      transform="matrix(0.87763554,0,0,0.84751617,55.466929,18.64315)">

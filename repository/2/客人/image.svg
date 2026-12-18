@@ -8,10 +8,6 @@
    id="Capa_1"
    viewBox="0 0 401.138 401.138"
    xml:space="preserve"
-   sodipodi:docname="house-visiting-svgrepo-com.svg"
-   inkscape:version="1.4.2 (2aeb623e1d, 2025-05-12)"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg"><defs
    id="defs5">
@@ -21,25 +17,7 @@
 		
 		
 		
-	</defs><sodipodi:namedview
-   id="namedview5"
-   pagecolor="#ffffff"
-   bordercolor="#000000"
-   borderopacity="0.25"
-   inkscape:showpageshadow="2"
-   inkscape:pageopacity="0.0"
-   inkscape:pagecheckerboard="0"
-   inkscape:deskcolor="#d1d1d1"
-   showgrid="false"
-   inkscape:zoom="1.40125"
-   inkscape:cx="400"
-   inkscape:cy="400"
-   inkscape:window-width="2560"
-   inkscape:window-height="1329"
-   inkscape:window-x="0"
-   inkscape:window-y="0"
-   inkscape:window-maximized="1"
-   inkscape:current-layer="Capa_1" />
+	</defs>
 <path
    style="fill:#800080"
    d="m 98.795,226.834 c 10.987,-6.978 18.286,-19.227 18.286,-33.205 0,-21.745 -17.628,-39.368 -39.368,-39.368 -21.745,0 -39.373,17.623 -39.373,39.368 0,13.978 7.31,26.227 18.286,33.205 C 23.959,236.021 0,266.017 0,301.622 c 0,42.92 155.416,42.92 155.416,0 0,-35.605 -23.954,-65.596 -56.621,-74.788 z"

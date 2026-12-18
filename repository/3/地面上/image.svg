@@ -11,32 +11,10 @@
    preserveAspectRatio="xMidYMid meet"
    version="1.1"
    id="svg5"
-   sodipodi:docname="image.svg"
-   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
   <defs
      id="defs5" />
-  <sodipodi:namedview
-     id="namedview5"
-     pagecolor="#ffffff"
-     bordercolor="#000000"
-     borderopacity="0.25"
-     inkscape:showpageshadow="2"
-     inkscape:pageopacity="0.0"
-     inkscape:pagecheckerboard="0"
-     inkscape:deskcolor="#d1d1d1"
-     inkscape:zoom="1.03625"
-     inkscape:cx="399.51749"
-     inkscape:cy="400"
-     inkscape:window-width="1514"
-     inkscape:window-height="1036"
-     inkscape:window-x="36"
-     inkscape:window-y="32"
-     inkscape:window-maximized="0"
-     inkscape:current-layer="svg5" />
   <path
      d="M5.35 78.58c.29 8.9 14.31 9.69 21.42 15c9.72 7.25 13.51 21.75 24.72 26.04s27.03 6.43 45.15 2.31s28.43-14.81 25.38-25.71c-3.79-13.51-20.76-26.7-54.38-30.32s-51.08 1.98-54.87 3.46c-3.79 1.48-7.58 4.12-7.42 9.22z"
      fill="#94a61d"

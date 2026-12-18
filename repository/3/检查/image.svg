@@ -1,20 +1,134 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
-
 <svg
-   fill="#000000"
+   viewBox="0 0 120 120"
    version="1.1"
-   id="Layer_1"
-   width="800px"
-   height="800px"
-   viewBox="0 0 248 256"
-   enable-background="new 0 0 248 256"
-   xml:space="preserve"
+   id="svg9"
    xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg"><defs
-   id="defs1" />
-<path
-   d="M118,31v194l128,29V2L118,31z M130,40.59l104-23.57v221.96l-104-23.57V40.59z M2,30v224h39v-30h12  c18.085,0,31.965-15.162,31.965-33.346v-19.666h14.033c3.755,0,6.72-2.965,6.72-6.621c0-0.889-0.099-1.779-0.494-2.569  l-19.468-47.435c0,0-1.779-18.085-3.36-25.002C75.181,58.132,40.751,30,3,30C2.704,30,2.988,30,2,30z M54.824,116.635  c0-4.941,3.953-8.894,8.894-8.894s8.894,3.953,8.894,8.894c0,4.941-3.953,8.894-8.894,8.894S54.824,121.576,54.824,116.635z   M140.146,165.397V96.922l12.736-1.059v70.607l4.449,0.375v-57.466l13.847-0.7v59.333l4.886,0.412v-35.052l15.112,0.082v36.242  l5.298,0.446v-23.248l16.556,0.567v24.075l9.907,0.834V83.875l6.864-0.657v95.449l-97-9.282v-4.516v-0.091L140.146,165.397z"
-   id="path1"
-   style="fill:#ff0000" />
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs9" />
+  <g
+     id="g9"
+     transform="matrix(1.3494706,0,0,1.351557,-15.570354,-21.09342)">
+    <circle
+       cx="56"
+       cy="60"
+       r="38"
+       fill="#fbbf24"
+       stroke="#92400e"
+       stroke-width="3.5"
+       id="circle2" />
+    <path
+       d="m 32,50 c 3,-2 11,-2 14,1"
+       fill="none"
+       stroke="#78350f"
+       stroke-width="4"
+       stroke-linecap="round"
+       id="path2" />
+    <path
+       d="m 32,52 c 3,3 11,3 14,0"
+       fill="none"
+       stroke="#78350f"
+       stroke-width="3.5"
+       stroke-linecap="round"
+       id="path3" />
+    <path
+       d="m 29,42 c 5,-1 12,1 16,4"
+       fill="none"
+       stroke="#78350f"
+       stroke-width="3.5"
+       stroke-linecap="round"
+       id="path4" />
+    <ellipse
+       cx="64"
+       cy="51"
+       rx="8"
+       ry="10"
+       fill="#ffffff"
+       stroke="#78350f"
+       stroke-width="3"
+       id="ellipse4" />
+    <circle
+       cx="64"
+       cy="51"
+       r="4.5"
+       fill="#1e293b"
+       id="circle4" />
+    <circle
+       cx="62"
+       cy="48"
+       r="1.8"
+       fill="#ffffff"
+       id="circle5" />
+    <path
+       d="m 57,37 c 5,-1 13,1 16,6"
+       fill="none"
+       stroke="#78350f"
+       stroke-width="3.5"
+       stroke-linecap="round"
+       id="path5" />
+    <path
+       d="m 42,76 c 5,-2 11,-2 16,0"
+       fill="none"
+       stroke="#78350f"
+       stroke-width="3.5"
+       stroke-linecap="round"
+       id="path6" />
+    <path
+       d="m 36,82 c 2,6 6,11 12,11 6,0 8,-6 6,-12"
+       fill="#fbbf24"
+       stroke="#92400e"
+       stroke-width="3"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       id="path7" />
+    <circle
+       cx="44"
+       cy="83"
+       r="2.5"
+       fill="#78350f"
+       id="circle7" />
+    <line
+       x1="90"
+       y1="84"
+       x2="76"
+       y2="70"
+       stroke="#1e293b"
+       stroke-width="5"
+       stroke-linecap="round"
+       id="line7" />
+    <line
+       x1="90"
+       y1="84"
+       x2="76"
+       y2="70"
+       stroke="#ea580c"
+       stroke-width="2.5"
+       stroke-linecap="round"
+       id="line8" />
+    <circle
+       cx="66"
+       cy="51"
+       r="17"
+       fill="#0284c7"
+       fill-opacity="0.2"
+       stroke="#1e293b"
+       stroke-width="4"
+       id="circle8" />
+    <circle
+       cx="66"
+       cy="51"
+       r="14"
+       fill="none"
+       stroke="#0284c7"
+       stroke-width="2.5"
+       id="circle9" />
+    <path
+       d="m 58,42 a 12,12 0 0 1 15,0"
+       fill="none"
+       stroke="#ffffff"
+       stroke-width="2.5"
+       stroke-linecap="round"
+       id="path9" />
+  </g>
 </svg>

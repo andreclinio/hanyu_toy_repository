@@ -1,7 +1,10 @@
 {
   "permissions": {
     "allow": [
-      "Bash(xargs -I{} sh -c 'grep -qP \" \" \"{}\" && echo \"{}\"')"
+      "Bash(xargs -I{} sh -c 'grep -qP \" \" \"{}\" && echo \"{}\"')",
+      "Bash(xargs -0 -r -n1 echo)",
+      "Bash(python3 -c \"import cairosvg\")",
+      "Bash(python3 -c \"import matplotlib\")"
     ]
   }
 }

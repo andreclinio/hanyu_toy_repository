@@ -1,16 +1,55 @@
-<?xml version="1.0" ?>
-<!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
-<svg width="800px" height="800px" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
-<defs>
-<style>.cls-1{fill:#8c9eff;}.cls-2{fill:#5f7cf9;}</style>
-</defs>
-<title/>
-<g id="dots">
-<circle class="cls-1" cx="16" cy="16" r="3"/>
-<circle class="cls-1" cx="16" cy="8" r="3"/>
-<circle class="cls-1" cx="16" cy="24" r="3"/>
-<path class="cls-2" d="M16,13v6a3,3,0,0,0,0-6Z"/>
-<path class="cls-2" d="M16,5v6a3,3,0,0,0,0-6Z"/>
-<path class="cls-2" d="M16,21v6a3,3,0,0,0,0-6Z"/>
-</g>
-</svg>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 120 120"
+   version="1.1"
+   id="svg7"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs7" />
+  <circle
+     cx="60"
+     cy="60"
+     r="52"
+     fill="#F0FDFA"
+     stroke="#0D9488"
+     stroke-width="4"
+     id="circle1" />
+  <path
+     d="m 26.003225,87.079675 h 67.99355"
+     stroke="#115e59"
+     stroke-width="4.88567"
+     stroke-linecap="round"
+     id="path5" />
+  <g
+     id="g7"
+     transform="translate(2.7084856)">
+    <ellipse
+       cx="30.093664"
+       cy="60"
+       fill="#0d9488"
+       stroke="#115e59"
+       stroke-width="4.74805"
+       id="circle5"
+       rx="9.5192461"
+       ry="8.9797964" />
+    <ellipse
+       cx="57.291515"
+       cy="60"
+       fill="#0d9488"
+       stroke="#115e59"
+       stroke-width="4.74805"
+       id="circle6"
+       rx="9.5192461"
+       ry="8.9797964" />
+    <ellipse
+       cx="84.489365"
+       cy="60"
+       fill="#0d9488"
+       stroke="#115e59"
+       stroke-width="4.74805"
+       id="circle7"
+       rx="9.5192461"
+       ry="8.9797964" />
+  </g>
+</svg>

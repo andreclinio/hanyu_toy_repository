@@ -10,32 +10,10 @@
    data-name="Flat Line"
    class="icon flat-line"
    version="1.1"
-   sodipodi:docname="image.svg"
-   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
   <defs
      id="defs1" />
-  <sodipodi:namedview
-     id="namedview1"
-     pagecolor="#ffffff"
-     bordercolor="#000000"
-     borderopacity="0.25"
-     inkscape:showpageshadow="2"
-     inkscape:pageopacity="0.0"
-     inkscape:pagecheckerboard="0"
-     inkscape:deskcolor="#d1d1d1"
-     inkscape:zoom="0.98125"
-     inkscape:cx="399.49045"
-     inkscape:cy="400"
-     inkscape:window-width="1920"
-     inkscape:window-height="971"
-     inkscape:window-x="0"
-     inkscape:window-y="0"
-     inkscape:window-maximized="1"
-     inkscape:current-layer="toilet-paper-6" />
   <path
      id="secondary"
      d="M15,21H4V11H15c2.76,0,5-1.79,5-4V17C20,19.21,17.76,21,15,21Z"

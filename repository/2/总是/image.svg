@@ -8,32 +8,10 @@
    class="icon"
    version="1.1"
    id="svg52"
-   sodipodi:docname="image.svg"
-   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
   <defs
      id="defs52" />
-  <sodipodi:namedview
-     id="namedview52"
-     pagecolor="#ffffff"
-     bordercolor="#000000"
-     borderopacity="0.25"
-     inkscape:showpageshadow="2"
-     inkscape:pageopacity="0.0"
-     inkscape:pagecheckerboard="0"
-     inkscape:deskcolor="#d1d1d1"
-     inkscape:zoom="1.03625"
-     inkscape:cx="399.51749"
-     inkscape:cy="400"
-     inkscape:window-width="1574"
-     inkscape:window-height="1036"
-     inkscape:window-x="36"
-     inkscape:window-y="32"
-     inkscape:window-maximized="0"
-     inkscape:current-layer="svg52" />
   <path
      d="M993.763 493.538v35c0 13.331-6.04 26.664-18.135 37.137-140.15 121.422-280.35 242.795-420.49 364.219-11.814 10.237-25.813 15.501-42.454 15.501v-35c16.643 0 30.64-5.264 42.454-15.501 140.141-121.424 280.336-242.802 420.49-364.217 12.095-10.475 18.135-23.803 18.135-37.139z"
      fill="#4E86B8"
