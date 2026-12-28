@@ -1,0 +1,39 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  
+  <circle cx="60" cy="60" r="52" fill="#FDF2F8" stroke="#DB2777" stroke-width="4" />
+
+  
+  <path d="M 28 102 C 28 85, 41 74, 60 74 C 79 74, 92 85, 92 102 Z" fill="#FFFFFF" stroke="#1E293B" stroke-width="3.8" stroke-linejoin="round" />
+
+  
+  <path d="M 44 76 C 50 84, 70 84, 76 76" fill="none" stroke="#DB2777" stroke-width="3.2" stroke-linecap="round" />
+  <circle cx="48" cy="81" r="2.5" fill="#FCE7F3" stroke="#1E293B" stroke-width="1.8" />
+  <circle cx="53" cy="83" r="2.5" fill="#FCE7F3" stroke="#1E293B" stroke-width="1.8" />
+  <circle cx="58" cy="84" r="2.5" fill="#FCE7F3" stroke="#1E293B" stroke-width="1.8" />
+  <circle cx="63" cy="83" r="2.5" fill="#FCE7F3" stroke="#1E293B" stroke-width="1.8" />
+  <circle cx="68" cy="81" r="2.5" fill="#FCE7F3" stroke="#1E293B" stroke-width="1.8" />
+
+  
+  <circle cx="60" cy="50" r="18.5" fill="#FFFFFF" stroke="#1E293B" stroke-width="3.8" />
+
+  
+  <circle cx="39" cy="53" r="3" fill="#FCE7F3" stroke="#1E293B" stroke-width="2" />
+  <circle cx="81" cy="53" r="3" fill="#FCE7F3" stroke="#1E293B" stroke-width="2" />
+
+  
+  
+  <circle cx="60" cy="27" r="10" fill="#DB2777" stroke="#1E293B" stroke-width="3.5" />
+  <circle cx="60" cy="27" r="4.5" fill="#F472B6" />
+  
+  <path d="M 39 42 C 40 32, 54 28, 60 33 C 66 28, 80 32, 81 42 C 83 48, 82 56, 81 56 C 76 56, 75 42, 60 42 C 45 42, 44 56, 39 56 C 38 56, 37 48, 39 42 Z" fill="#BE185D" stroke="#1E293B" stroke-width="3.5" stroke-linejoin="round" />
+
+  
+  
+  <path d="M 49 50 C 51 52, 54 52, 56 50" fill="none" stroke="#1E293B" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M 64 50 C 66 52, 69 52, 71 50" fill="none" stroke="#1E293B" stroke-width="2.5" stroke-linecap="round" />
+  
+  <path d="M 55 49 L 57 47" stroke="#1E293B" stroke-width="2" stroke-linecap="round" />
+  <path d="M 65 49 L 63 47" stroke="#1E293B" stroke-width="2" stroke-linecap="round" />
+  
+  <path d="M 53 60 C 56 63, 64 63, 67 60" fill="none" stroke="#1E293B" stroke-width="2.8" stroke-linecap="round" />
+</svg>
