@@ -1,0 +1,35 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  
+  <circle cx="60" cy="60" r="52" fill="#ECFDF5" stroke="#059669" stroke-width="4" />
+
+  
+  <rect x="24" y="36" width="72" height="58" rx="8" fill="#FFFFFF" stroke="#1E293B" stroke-width="4" stroke-linejoin="round" />
+
+  
+  <path d="M 24 44 C 24 39.6, 27.6 36, 32 36 L 88 36 C 92.4 36, 96 39.6, 96 44 L 96 52 L 24 52 Z" fill="#059669" stroke="#1E293B" stroke-width="4" stroke-linejoin="round" />
+
+  
+  <rect x="39" y="27" width="8" height="16" rx="4" fill="#F8FAFC" stroke="#1E293B" stroke-width="3.5" />
+  <rect x="73" y="27" width="8" height="16" rx="4" fill="#F8FAFC" stroke="#1E293B" stroke-width="3.5" />
+
+  
+  
+  <rect x="33" y="60" width="10" height="8" rx="2" fill="#D1FAE5" stroke="#059669" stroke-width="2" />
+  <rect x="48" y="60" width="10" height="8" rx="2" fill="#D1FAE5" stroke="#059669" stroke-width="2" />
+  <rect x="63" y="60" width="10" height="8" rx="2" fill="#D1FAE5" stroke="#059669" stroke-width="2" />
+  <rect x="78" y="60" width="10" height="8" rx="2" fill="#D1FAE5" stroke="#059669" stroke-width="2" />
+  
+  <rect x="33" y="71" width="10" height="8" rx="2" fill="#D1FAE5" stroke="#059669" stroke-width="2" />
+  <rect x="48" y="71" width="10" height="8" rx="2" fill="#D1FAE5" stroke="#059669" stroke-width="2" />
+  <rect x="63" y="71" width="10" height="8" rx="2" fill="#D1FAE5" stroke="#059669" stroke-width="2" />
+  <rect x="78" y="71" width="10" height="8" rx="2" fill="#D1FAE5" stroke="#059669" stroke-width="2" />
+  
+  <rect x="33" y="82" width="10" height="8" rx="2" fill="#D1FAE5" stroke="#059669" stroke-width="2" />
+  <rect x="48" y="82" width="10" height="8" rx="2" fill="#D1FAE5" stroke="#059669" stroke-width="2" />
+  <rect x="63" y="82" width="10" height="8" rx="2" fill="#D1FAE5" stroke="#059669" stroke-width="2" />
+  <rect x="78" y="82" width="10" height="8" rx="2" fill="#D1FAE5" stroke="#059669" stroke-width="2" />
+
+  
+  <circle cx="94" cy="34" r="14" fill="#059669" stroke="#1E293B" stroke-width="3.2" />
+  <path d="M 88.5 34 L 99 34 M 94.5 29.5 L 99 34 L 94.5 38.5" fill="none" stroke="#ECFDF5" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

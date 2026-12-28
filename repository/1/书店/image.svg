@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 120 120"
+   version="1.1"
+   id="svg10"
+   sodipodi:docname="image.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs10" />
+  <sodipodi:namedview
+     id="namedview10"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="6.9083333"
+     inkscape:cx="60"
+     inkscape:cy="60"
+     inkscape:window-width="1857"
+     inkscape:window-height="1036"
+     inkscape:window-x="36"
+     inkscape:window-y="32"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg10" />
+  <path
+     d="M 14.36091,104.97911 V 51.683192 c 0,-3.475821 3.603086,-6.951642 7.206172,-6.951642 h 76.865837 c 3.603081,0 7.206171,3.475821 7.206171,6.951642 v 53.295918 z"
+     fill="#ffffff"
+     stroke="#1e293b"
+     stroke-width="3.8"
+     stroke-linejoin="round"
+     id="path1"
+     style="fill:#cccccc" />
+  <path
+     d="M 9.5567992,44.73155 H 110.4432 l -4.80411,16.220498 H 14.360913 Z"
+     fill="#ea580c"
+     stroke="#1e293b"
+     stroke-width="3.5"
+     stroke-linejoin="round"
+     id="path2" />
+  <path
+     d="M 26.371199,44.73155 V 60.952048 M 43.1856,44.73155 V 60.952048 M 60,44.73155 V 60.952048 M 76.814402,44.73155 V 60.952048 M 93.628801,44.73155 v 16.220498"
+     stroke="#fef08a"
+     stroke-width="4"
+     id="path3" />
+  <path
+     d="M 9.5567992,44.73155 H 110.4432 l -4.80411,16.220498 H 14.360913 Z"
+     fill="none"
+     stroke="#1e293b"
+     stroke-width="3.5"
+     stroke-linejoin="round"
+     id="path4" />
+  <path
+     d="m 13.760398,60.952048 c 2.402058,3.475821 6.005144,3.475821 8.407201,0 2.402057,3.475821 6.005143,3.475821 8.4072,0 2.402058,3.475821 6.005144,3.475821 8.407201,0 2.402057,3.475821 6.005143,3.475821 8.4072,0 2.402058,3.475821 6.005143,3.475821 8.407201,0 2.402057,3.475821 6.005143,3.475821 8.4072,0 2.402057,3.475821 6.005143,3.475821 8.407201,0 2.402057,3.475821 6.005143,3.475821 8.4072,0 2.402057,3.475821 6.005143,3.475821 8.4072,0 2.402058,3.475821 6.005144,3.475821 8.407204,0 2.402044,3.475821 6.005134,3.475821 8.407194,0"
+     fill="none"
+     stroke="#1e293b"
+     stroke-width="3.5"
+     stroke-linecap="round"
+     id="path5" />
+  <rect
+     x="43.1856"
+     y="67.903687"
+     width="33.628803"
+     height="37.075424"
+     rx="3.603086"
+     fill="#e0f2fe"
+     stroke="#1e293b"
+     stroke-width="3.2"
+     id="rect5" />
+  <rect
+     x="56.396915"
+     y="77.172546"
+     width="7.206172"
+     height="20.854925"
+     rx="1.2010286"
+     fill="#4f46e5"
+     stroke="#1e293b"
+     stroke-width="2.2"
+     id="rect6" />
+  <rect
+     x="55.796398"
+     y="73.696724"
+     width="8.4072008"
+     height="24.330746"
+     rx="1.2010286"
+     fill="#16a34a"
+     stroke="#1e293b"
+     stroke-width="2.2"
+     id="rect7" />
+  <rect
+     x="57.597942"
+     y="80.648369"
+     width="4.8041143"
+     height="17.379105"
+     rx="0.96082294"
+     fill="#d97706"
+     stroke="#1e293b"
+     stroke-width="2.2"
+     id="rect8" />
+  <path
+     d="M 41.984572,104.97911 V 72.538117 c 0,-2.896517 3.002571,-5.793035 6.005143,-5.793035 h 24.020573 c 3.00257,0 6.00514,2.896518 6.00514,5.793035 v 32.440993 z"
+     fill="#ffffff"
+     stroke="#1e293b"
+     stroke-width="3.5"
+     stroke-linejoin="round"
+     id="path8"
+     style="fill:#ececec" />
+  <line
+     x1="60"
+     y1="66.745079"
+     x2="60"
+     y2="104.97911"
+     stroke="#1e293b"
+     stroke-width="2.5"
+     id="line8" />
+  <ellipse
+     cx="60"
+     cy="86.441399"
+     fill="#1e293b"
+     id="circle8"
+     rx="2.4020572"
+     ry="2.317214"
+     style="stroke-width:1.17963" />
+  <ellipse
+     cx="60"
+     cy="86.441399"
+     fill="#1e293b"
+     id="circle9"
+     rx="2.4020572"
+     ry="2.317214"
+     style="stroke-width:1.17963" />
+  <g
+     transform="matrix(1.2010286,0,0,1.158607,60,26.193839)"
+     id="g10">
+    <rect
+       x="-16"
+       y="-12"
+       width="32"
+       height="23"
+       rx="4"
+       fill="#4f46e5"
+       stroke="#1e293b"
+       stroke-width="3.2"
+       id="rect9" />
+    <path
+       d="m -11,-4 c 4,-2 8,-2 11,0 V 5 C -3,3 -7,3 -11,5 Z"
+       fill="#ffffff"
+       stroke="#1e293b"
+       stroke-width="1.8"
+       stroke-linejoin="round"
+       id="path9" />
+    <path
+       d="m 0,-4 c 3,-2 7,-2 11,0 V 5 C 7,3 3,3 0,5 Z"
+       fill="#ffffff"
+       stroke="#1e293b"
+       stroke-width="1.8"
+       stroke-linejoin="round"
+       id="path10" />
+  </g>
+</svg>
